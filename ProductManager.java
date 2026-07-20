@@ -51,6 +51,10 @@ public class ProductManager implements IProductCRUD, ISearchingProduct {
 
     @Override
     public void readProduct() {
+        if (products.isEmpty()) {
+        System.out.println("❌ The product list is empty.");
+        return;
+    }
         for (Product product : products) {
             System.out.println(product);
         }
