@@ -5,7 +5,7 @@ public class Book extends Product {
 
 
     public Book(String name, double price, int productquantity, String productID, String author, String genre, String publisher) {
-        super(name, 0, 0, productID);
+        super(name, price, productquantity, productID);
         this.author = author;
         this.genre = genre;
         this.publisher = publisher;

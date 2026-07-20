@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public interface IProductCRUD {
     void createProduct(Scanner scanner);
     void readProduct();

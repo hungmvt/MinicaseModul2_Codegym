@@ -4,7 +4,7 @@ public class Stationery extends Product {
     private String color;   
 
     public Stationery(String name, double price, int productquantity, String productID, String brand, String type, String color) {
-        super(name, 0, 0, productID);
+        super(name, price, productquantity, productID);
         this.brand = brand;
         this.type = type;
         this.color = color;

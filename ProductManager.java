@@ -31,7 +31,7 @@ public class ProductManager implements IProductCRUD, ISearchingProduct {
             String genre = scanner.nextLine();
             System.out.print("Enter publisher: ");
             String publisher = scanner.nextLine();
-            Book book = new Book(name, price, quantity, generateBookID(), author, genre, publisher);
+            Book book = new Book(name, price, quantity, ProductIDGenerator.generateBookID(), author, genre, publisher);
             products.add(book);
             System.out.println("Book created: " + book);
         } else if(choice == 2) {
@@ -41,7 +41,7 @@ public class ProductManager implements IProductCRUD, ISearchingProduct {
             String type = scanner.nextLine();
             System.out.print("Enter color: ");
             String color = scanner.nextLine();
-            Stationery stationery = new Stationery(name, price, quantity, generateStationeryID(), brand, type, color);
+            Stationery stationery = new Stationery(name, price, quantity, ProductIDGenerator.generateStationeryID(), brand, type, color);
             products.add(stationery);
             System.out.println("Stationery created: " + stationery);
         } else {
